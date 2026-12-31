@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trabber": {
+      "type": "http",
+      "url": "https://www.trabber.com/mcp"
+    }
+  }
+}

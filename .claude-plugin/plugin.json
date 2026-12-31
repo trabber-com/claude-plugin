@@ -1,0 +1,14 @@
+{
+  "name": "trabber",
+  "displayName": "Trabber",
+  "version": "1.1.0",
+  "description": "Search and compare flights, hotels and other accommodation, rental cars and trains across airline, agency and booking websites, with direct links to book with the seller.",
+  "author": { "name": "Trabber", "url": "https://www.trabber.com" },
+  "homepage": "https://www.trabber.com",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.trabber.com/ai-plugin/",
+  "supportUrl": "https://www.trabber.com/contact",
+  "privacyPolicyUrl": "https://www.trabber.com/show/legal#privacy",
+  "termsOfServiceUrl": "https://www.trabber.com/show/legal#terms",
+  "keywords": ["travel", "flights", "hotels", "car-rental", "trains", "price-comparison"]
+}
